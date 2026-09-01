@@ -10,6 +10,7 @@
 - 📫 How to reach me: => Linkedin :)
 
 ## GitHub Stats
+![yipfram's GitHub stats](https://gitranks.com/api/badge/v2/yipfram?ranking=c&context=country&type=percentile&meta=none&label=Contributor+Rank&cornerStyle=rounded&labelBgColor=%235c5c5c&valueBgColor=%232282c2)
 ![yipfram's GitHub stats](https://own-github-readme-stats-six.vercel.app/api?username=yipfram)
 ![Top Langs](https://own-github-readme-stats-six.vercel.app/api/top-langs/?username=yipfram&layout=compact)
 
