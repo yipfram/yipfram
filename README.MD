@@ -16,5 +16,5 @@
 ![yipfram's GitHub stats](https://own-github-readme-stats-six.vercel.app/api?username=yipfram)
 ![Top Langs](https://own-github-readme-stats-six.vercel.app/api/top-langs/?username=yipfram&layout=compact)
 
-## My activity :)
-[![My discord](https://lanyard.cnrad.dev/api/277127628308217856?hideProfile=true)](https://www.youtube.com/watch?v=xvFZjo5PgG0&pp=ygUJcmljayByb2xs)
+## My activity across gh and gitlab :)
+![My code activity](https://heatmap-api.romain-rochas.fr/embed/yipfram/default-light.svg)
